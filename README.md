@@ -116,7 +116,7 @@ This repository tracks the modern BaaS landscape across two distinct layers:
 
 
 
-> The global Backend-as-a-Service (BaaS) market is valued at approximately **$6.8 billion–$7.5 billion** in 2026 and is projected to exceed **$24.5 billion by 2033** (**20%+ CAGR**), fueled by AI code-generation workflows, cross-platform mobile apps, and real-time collaborative software. Hyperscale cloud ecosystems (**Google Firebase**, **AWS Amplify**, **MongoDB Atlas**) anchor enterprise workloads, while open-core developer favorites (**Supabase**, **Convex**, **Appwrite**, **Hasura**, **Nhost**) and lightweight self-hosted binaries (**PocketBase**, **Parse Server**) dominate modern developer adoption.
+> The global Backend-as-a-Service (BaaS) market is valued at approximately **$6.8 billion–$7.5 billion** in 2026 and is projected to exceed **$24.5 billion by 2033** (**20%+ CAGR**), fueled by AI code-generation workflows, cross-platform mobile apps, and real-time collaborative software. The sector is **moderately fragmented** rather than winner-take-all: hyperscale cloud ecosystems (**Google Firebase**, **AWS Amplify**, **MongoDB Atlas**) anchor enterprise workloads, while open-core developer favorites (**Supabase**, **Convex**, **Appwrite**, **Hasura**, **Nhost**) and lightweight self-hosted binaries (**PocketBase**, **Parse Server**) capture strong developer adoption.
 
 
 
@@ -153,3 +153,25 @@ Below is a detailed comparison of commercial Cloud Backend-as-a-Service (BaaS) p
 | **[Xano](https://xano.com)** | **~$100M+ Est. Valuation** ($15M+ raised, Series A) | 🧩 Scalable no-code/low-code backend platform featuring a visual API builder, managed PostgreSQL, and background cron workers. | Visual No-Code API logic, managed PostgreSQL, RBAC Auth, Redis caching, external API connectors | **$85/month** (Launch plan billed annually; Scale plans from **$199+/month** with dedicated instances) | **Permanent Free Tier**: Build tier at **$0/mo** with 100,000 database records and rate-limited API testing |
 
 | **[Nhost](https://nhost.io)** | **~$30M+ Est. Valuation** ($3M+ raised; Nauta Capital) | 🐘 Open-source GraphQL-first Firebase alternative combining PostgreSQL, Hasura GraphQL, Auth, Storage, and Serverless Functions. | Dedicated Postgres, Hasura GraphQL Engine, Hasura Auth, S3 Storage, Run containerized services | **$25/month** (Pro plan: dedicated compute, automated backups, 10 GB DB, 100K MAUs) | **Permanent Free Tier**: **1 free starter project** with 1 GB database, 1 GB storage, & 10K MAUs |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Focus & Core Stack | Key Capabilities |
+|:---|:---|:---|
+| **[Supabase](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers) | PostgreSQL, GoTrue, PostgREST, Realtime | Full open-source Firebase alternative with Postgres, Auth, S3 Storage, Edge Functions, and Vector DB |
+| **[Strapi](https://github.com/strapi/strapi)** [![GitHub stars](https://img.shields.io/github/stars/strapi/strapi?style=social&color=white)](https://github.com/strapi/strapi/stargazers) | Node.js, TypeScript, REST/GraphQL | Leading open-source headless CMS and customizable API backend |
+| **[Appwrite](https://github.com/appwrite/appwrite)** [![GitHub stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers) | PHP/Swoole, Docker, MariaDB | End-to-end self-hosted BaaS with Auth, Databases, Storage, Functions, and Messaging |
+| **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers) | Go, Embedded SQLite | Single-file executable BaaS with realtime subscriptions, built-in auth, and admin UI |
+| **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** [![GitHub stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers) | Haskell, PostgreSQL | Instant, high-performance GraphQL and REST APIs with declarative RBAC permissions |
+| **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers) | TypeScript, Node.js, Any SQL DB | Real-time API and data studio wrapper over any SQL database |
+| **[PostgREST](https://github.com/PostgREST/postgrest)** [![GitHub stars](https://img.shields.io/github/stars/PostgREST/postgrest?style=social&color=white)](https://github.com/PostgREST/postgrest/stargazers) | Haskell, PostgreSQL | Standalone web server turning any PostgreSQL database directly into a RESTful API |
+| **[Parse Server](https://github.com/parse-community/parse-server)** [![GitHub stars](https://img.shields.io/github/stars/parse-community/parse-server?style=social&color=white)](https://github.com/parse-community/parse-server/stargazers) | Node.js, Express, MongoDB/Postgres | Mature open-source BaaS framework supporting GraphQL, REST, push notifications, and cloud code |
+| **[RxDB](https://github.com/pubkey/rxdb)** [![GitHub stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers) | TypeScript, Offline-First | Reactive client-side NoSQL database with real-time replication for web, mobile, and Electron |
+| **[Nakama](https://github.com/heroiclabs/nakama)** [![GitHub stars](https://img.shields.io/github/stars/heroiclabs/nakama?style=social&color=white)](https://github.com/heroiclabs/nakama/stargazers) | Go, CockroachDB/PostgreSQL | Distributed open-source game and social backend with realtime multiplayer, chat, and leaderboards |
+| **[Nhost](https://github.com/nhost/nhost)** [![GitHub stars](https://img.shields.io/github/stars/nhost/nhost?style=social&color=white)](https://github.com/nhost/nhost/stargazers) | PostgreSQL, Hasura, Go, TypeScript | Open-source GraphQL-first Firebase alternative with Auth, Storage, and Serverless Functions |
+| **[ElectricSQL](https://github.com/electric-sql/electric)** [![GitHub stars](https://img.shields.io/github/stars/electric-sql/electric?style=social&color=white)](https://github.com/electric-sql/electric/stargazers) | Elixir, PostgreSQL | Postgres sync engine for local-first, reactive web and mobile applications |
+| **[InstantDB](https://github.com/instantdb/instant)** [![GitHub stars](https://img.shields.io/github/stars/instantdb/instant?style=social&color=white)](https://github.com/instantdb/instant/stargazers) | Clojure, TypeScript | Modern client-side database with real-time sync, offline support, and multiplayer primitives |
