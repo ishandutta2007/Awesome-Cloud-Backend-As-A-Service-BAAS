@@ -1,28 +1,17 @@
 # Awesome-Cloud-Backend-As-A-Service-BAAS
 
+![Awesome Cloud BaaS Banner](assets/banner.svg)
+
 ## Top Cloud Backend-as-a-Service (BaaS) Tools Ecosystem
-
-
-
-
 
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-8865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Backend-As-A-Service-BAAS?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Backend-As-A-Service-BAAS/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Backend-As-A-Service-BAAS?style=social)](https://github.com/ishandutta2007/Awesome-Cloud-Backend-As-A-Service-BAAS/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -175,3 +164,9 @@ Below is a detailed comparison of commercial Cloud Backend-as-a-Service (BaaS) p
 | **[Nhost](https://github.com/nhost/nhost)** [![GitHub stars](https://img.shields.io/github/stars/nhost/nhost?style=social&color=white)](https://github.com/nhost/nhost/stargazers) | PostgreSQL, Hasura, Go, TypeScript | Open-source GraphQL-first Firebase alternative with Auth, Storage, and Serverless Functions |
 | **[ElectricSQL](https://github.com/electric-sql/electric)** [![GitHub stars](https://img.shields.io/github/stars/electric-sql/electric?style=social&color=white)](https://github.com/electric-sql/electric/stargazers) | Elixir, PostgreSQL | Postgres sync engine for local-first, reactive web and mobile applications |
 | **[InstantDB](https://github.com/instantdb/instant)** [![GitHub stars](https://img.shields.io/github/stars/instantdb/instant?style=social&color=white)](https://github.com/instantdb/instant/stargazers) | Clojure, TypeScript | Modern client-side database with real-time sync, offline support, and multiplayer primitives |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Backend-As-A-Service-BAAS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Backend-As-A-Service-BAAS&type=date&legend=top-left)
