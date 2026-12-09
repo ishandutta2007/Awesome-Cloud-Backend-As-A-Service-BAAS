@@ -170,3 +170,16 @@ Below is a detailed comparison of commercial Cloud Backend-as-a-Service (BaaS) p
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Backend-As-A-Service-BAAS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Backend-As-A-Service-BAAS&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud BaaS**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute your favorite BaaS tools
+- 📢 **Share** it with your team and developer community
+
+☕ You can also support my open-source work by buying me a coffee on the **[GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)**!
